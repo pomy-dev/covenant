@@ -7,6 +7,8 @@ import Index from "./pages/Index.tsx";
 import DiscoverPage from "./pages/discover/page.tsx";
 import MemberProfilePage from "./pages/member-profile/page.tsx";
 import FeedPage from "./pages/feed/page.tsx";
+import MessagesPage from "./pages/messages/page.tsx";
+import EventsPage from "./pages/events/page.tsx";
 import NotFound from "./pages/NotFound.tsx";
 
 export default function App() {
@@ -21,6 +23,8 @@ export default function App() {
               <Route path="/discover" element={<DiscoverPage />} />
               <Route path="/members/:id" element={<MemberProfilePage />} />
               <Route path="/feed" element={<FeedPage />} />
+              <Route path="/messages" element={<MessagesPage />} />
+              <Route path="/events" element={<EventsPage />} />
             </Route>
             {/* ADD ALL CUSTOM ROUTES ABOVE THE CATCH-ALL "*" ROUTE */}
             <Route path="*" element={<NotFound />} />
